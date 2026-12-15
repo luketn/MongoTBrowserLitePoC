@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MongoTBrowserLite · Apache Lucene in WebAssembly</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="lite.css">
+<main>
+<header><strong>MongoTBrowserLite</strong><output id="state" role="status">Preparing WebAssembly…</output></header>
+<section>
+<h1>Search the harbour collection</h1>
+<p id="runtime">Starting OpenJDK Zero in this tab. The first visit downloads about 54 MB and may take a minute.</p>
+<p id="count">Indexing fictional venues…</p>
+<form>
+<input aria-label="Search terms" id="terms" value="maritime" maxlength="120" required>
+<select id="path" aria-label="Field"><option value="*">All text fields</option></select>
+<button id="search" disabled>Search</button>
+</form>
+<div class="filters"><label><input type="checkbox" id="free"> Free</label><label><input type="checkbox" id="access"> Step-free</label>
+<span>Try <button type="button" data-term="museum">museum</button> <button type="button" data-term="tides">tides</button> <button type="button" data-term="boats">boats</button></span></div>
+<div id="results" aria-live="polite"></div>
+</section>
+<section>
+<h2>Replace a document</h2>
+<p id="diff">Change Lantern House from maritime photographs to celestial charts. Lucene will rerun your query with the same document ID.</p>
+<button id="replace" disabled>Apply revision 2</button>
+<button id="restore" disabled>Reset collection</button>
+</section>
+<section>
+<h2>Index tools</h2>
+<details><summary>Search query · JSON</summary>
+<textarea id="query" rows="6" aria-label="Query JSON" spellcheck="false"></textarea>
+<button id="advanced" disabled>Run query</button>
+<p>Use text, phrase, equals, range, exists or compound. String equality requires a token mapping.</p></details>
+<details><summary>Index definition</summary>
+<textarea id="definition" rows="5" aria-label="Index definition" spellcheck="false">{
+  "mappings": { "dynamic": true }
+}</textarea>
+<button id="apply" disabled>Rebuild local index</button></details>
+<details><summary>Collection · JSON</summary>
+<p>Each document needs an _id. Edit the sample or paste a small array of your own. Indexing runs in memory. Reloading restores the sample.</p>
+<textarea id="docs" rows="12" aria-label="Collection JSON" spellcheck="false"></textarea>
+<button id="import" disabled>Index these documents</button></details>
+<details><summary>Runtime activity</summary><pre id="log"></pre></details>
+</section>
+<footer><a href="https://github.com/luketn/MongoTBrowserLitePoC">Source</a><a href="Lite.jar" download>Lite.jar</a><button id="restart">Restart JVM</button></footer>
+<p>Independent proof of concept using Apache Lucene. All searches run in this tab. The demo has no live database connection.</p>
+</main><script type="module" src="lite.mjs"></script></html>

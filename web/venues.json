@@ -1,0 +1,14 @@
+[
+ {"_id":"01","name":"Lantern House","description":"A gallery of maritime photographs.","tags":["photography","harbour"],"access":{"stepFree":true},"admission":{"amount":0},"revision":1},
+ {"_id":"02","name":"Bell Street Museum","description":"Watch the lighthouse lens turn at noon.","tags":["optics","lighthouse"],"access":{"stepFree":false},"admission":{"amount":5}},
+ {"_id":"03","name":"Saltwater Museum","description":"Follow the moon through a cycle of tides.","tags":["tides","moon"],"access":{"stepFree":true},"admission":{"amount":0}},
+ {"_id":"04","name":"Low Wharf","description":"Fishermen recorded the tides on these wooden pillars.","tags":["harbour","boats"],"access":{"stepFree":false},"admission":{"amount":0}},
+ {"_id":"05","name":"Glass Arcade","description":"A glassblowing studio makes lighthouse lenses by hand.","tags":["glass","craft"],"access":{"stepFree":true},"admission":{"amount":12}},
+ {"_id":"06","name":"East Basin Museum","description":"Explore the shipwrecks beneath the harbour.","tags":["diving","boats"],"access":{"stepFree":true},"admission":{"amount":7}},
+ {"_id":"07","name":"Signal Loft","description":"Learn the flags that guided ships through fog.","tags":["boats","signals"],"admission":{"amount":0}},
+ {"_id":"08","name":"Keel Works","description":"Build a miniature boat in the old dry dock.","tags":["craft","boats"],"access":{"stepFree":true},"admission":{"amount":0}},
+ {"_id":"09","name":"Moon Pool","description":"See how tides shape life under the pier.","tags":["wildlife","tides"],"access":{"stepFree":true},"admission":{"amount":8}},
+ {"_id":"10","name":"Lens Library","description":"Browse glass negatives from the harbour archives.","tags":["photography","glass"],"access":{"stepFree":true},"admission":{"amount":0}},
+ {"_id":"11","name":"Windward Hall","description":"Listen to recorded voices from the lighthouse.","tags":["audio","history"],"access":{"stepFree":true},"admission":{"amount":0}},
+ {"_id":"12","name":"Iron Quay","description":"Inspect salvaged clocks from two shipwrecks.","tags":["history","clocks"],"access":{"stepFree":true}}
+]

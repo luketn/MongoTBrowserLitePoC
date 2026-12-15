@@ -1,0 +1,26 @@
+select,textarea{background:#191919;border:1px solid #555;border-radius:3px;font:14px monospace;padding:10px;color:white;max-width:100%}
+select{width:100%;display:block;margin:6px 0 14px}
+form select{width:32%;min-width:18ch;margin:0}
+textarea{display:block;width:100%;margin:12px 0;line-height:1.5}
+details{margin:12px 0 16px}summary{cursor:pointer;color:#9cdcfe}
+#count{color:#9cdcfe;float:right;font:14px monospace}
+#cancel,#restart,#clear{background:#404040}
+#progress{margin-left:8px;color:#ccc}#projection{overflow-wrap:anywhere}
+.terminal{min-height:120px}.terminal pre{max-height:170px}
+footer{display:flex;justify-content:space-between;margin-top:10px}
+#results details{margin:0;padding:10px 0;border-bottom:1px solid #444}
+#results summary{color:white}#results pre{margin-left:20px}
+@media(max-width:580px){form{flex-wrap:wrap}form select{flex:1}#count,#progress{float:none;display:block;margin:8px 0}}
+[hidden]{display:none!important}
+#count{float:none;margin:14px 0}
+.filters,.filters label,.filters span{display:flex;align-items:center;gap:8px}
+.filters{margin:14px 0;gap:16px;flex-wrap:wrap}
+.filters label{flex:none}
+.filters input{margin:0;width:auto}
+.filters button{padding:3px 6px;background:#343d43;color:#9cdcfe}
+#restore{background:#404040}
+#runtime{font:13px/1.6 monospace;color:#99d9be}
+#results summary{line-height:1.8}
+#results summary small{display:block;color:#bbb;margin-left:90px}
+button:focus-visible,summary:focus-visible{outline:2px solid #9cdcfe}
+@media(max-width:580px){#results summary small{margin-left:0}button{margin-bottom:4px}footer a{margin:6px}}

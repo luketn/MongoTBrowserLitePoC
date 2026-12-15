@@ -1,0 +1,7 @@
+# Runtime and source notices
+
+MongoTBrowserLitePoC is an independent experiment. MongoDB does not sponsor or endorse it. The demo uses fictional documents.
+
+- [JavaBox](https://github.com/bmarti44/javabox) by Brian Martin, MIT. See [the license](JAVABOX-LICENSE.txt). The Pages build repacks its prebuilt file table to omit the unrelated game and data files. [Runtime download and build recipe](https://github.com/bmarti44/javabox/tree/main/build) and [OpenJDK port source](https://github.com/bmarti44/openjdk/tree/e339656cdd1c9e09aaf1c4ca9a87c399e3df56a7) including the [OpenJDK GPLv2 license with Classpath Exception](https://github.com/bmarti44/openjdk/blob/e339656cdd1c9e09aaf1c4ca9a87c399e3df56a7/LICENSE) and [third-party notices](https://github.com/bmarti44/openjdk/tree/e339656cdd1c9e09aaf1c4ca9a87c399e3df56a7/src/java.base/share/legal).
+- Lite.jar packages Apache Lucene core 9.11.1 with its original LICENSE and NOTICE and MongoDB BSON 5.6.5 classes, both under the Apache License 2.0. [Lucene sources](https://repo.maven.apache.org/maven2/org/apache/lucene/lucene-core/9.11.1/lucene-core-9.11.1-sources.jar) · [BSON sources](https://repo.maven.apache.org/maven2/org/mongodb/bson/5.6.5/bson-5.6.5-sources.jar).
+- The field conventions follow the public [MongoDB Search source](https://github.com/mongodb/mongot/tree/f3e432cbea951648ffe5b81a60a9c0ede42ed3ea/src/main/java/com/xgen/mongot/index). No MongoDB server or mongot binary is included.
