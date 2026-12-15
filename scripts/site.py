@@ -15,6 +15,15 @@ for name in ("Launch.java", "index.html", "style.css", "lite.css", "lite.mjs", "
 for name in ("build/Lite.jar", "JAVABOX-LICENSE.txt", "NOTICE.md"):
     shutil.copyfile(root / name, site / Path(name).name)
 
+if sys.argv[1:2] == ["--release"]:
+    runtime = Path(sys.argv[2])
+    for line in (root / "scripts/pages.sha256").read_text().splitlines():
+        expected, name = line.split()
+        if hashlib.sha256((runtime / name).read_bytes()).hexdigest() != expected:
+            raise ValueError("Unexpected release artifact: " + name)
+        shutil.copyfile(runtime / name, site / name)
+    sys.exit(0)
+
 with tempfile.TemporaryDirectory() as temp:
     runtime = Path(sys.argv[1]) if len(sys.argv) == 2 else Path(temp)
     for line in (root / "scripts/runtime.sha256").read_text().splitlines():
